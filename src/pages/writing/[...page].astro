@@ -48,7 +48,7 @@ const t = useTranslations(locale);
     <ul id="pieces">
       {page.data.map(data => <Card {...data} />)}
     </ul>
-    <p id="no-pieces" class="text-muted-foreground hidden">Nothing here yet.</p>
+    <p id="no-pieces" class="font-ui text-muted-foreground mt-6 text-sm hidden"></p>
   </Main>
 
   <Pagination {page} />
@@ -87,7 +87,11 @@ const t = useTranslations(locale);
           if (match) shown++;
         });
         buttons.forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
-        document.getElementById("no-pieces")?.classList.toggle("hidden", shown > 0);
+        const empty = document.getElementById("no-pieces");
+        if (empty) {
+          empty.textContent = `No pieces in ${btn.textContent?.trim()} yet.`;
+          empty.classList.toggle("hidden", shown > 0);
+        }
       })
     );
   }

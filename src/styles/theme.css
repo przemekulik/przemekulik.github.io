@@ -1,0 +1,39 @@
+/* Register design tokens for Tailwind v4 */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --font-app: var(--font-serif);
+  --font-ui: var(--font-sans);
+}
+
+/* "Quiet editorial" palette (plan.md, Decisions, Look).
+   ACCENT SWITCH: set --accent below to var(--ink) or var(--walnut), in both blocks. */
+:root,
+[data-theme="light"] {
+  --ink: #1f4a7a;
+  --walnut: #6a4223;
+  --accent: var(--ink);
+  --background: #f8f5ee;
+  --foreground: #1c1b19;
+  --muted-foreground: #5f5b54;
+  --accent-foreground: #f8f5ee;
+  --muted: #ece7dc;
+  --border: #ddd6c8;
+}
+
+[data-theme="dark"] {
+  --ink: #93b6e3;
+  --walnut: #d6ad87;
+  --accent: var(--ink);
+  --background: #141413;
+  --foreground: #e9e6e0;
+  --muted-foreground: #a6a198;
+  --accent-foreground: #141413;
+  --muted: #26251f;
+  --border: #34322d;
+}

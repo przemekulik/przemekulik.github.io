@@ -10,6 +10,33 @@ export const rehypeSidenotes = () => tree => {
     node.children?.forEach(c => walk(c, fn));
   };
 
+  // 0. In each footnote, make the quoted title the link and drop the bare URL.
+  const linkTitle = children => {
+    const i = children.findIndex(
+      c => c.tagName === "a" && c.children?.[0]?.value === c.properties?.href
+    );
+    if (i < 1) return children;
+    // smartypants can split the text into several nodes: join those before the URL
+    let start = i;
+    while (start > 0 && children[start - 1].type === "text") start--;
+    const text = children.slice(start, i).map(c => c.value).join("");
+    const m = text.replace(/,\s*$/, "").match(/^(.*)(\u201c[^\u201d]+\u201d)(.*)$/s);
+    if (!m) return children;
+    const link = { type: "element", tagName: "a", properties: { href: children[i].properties.href }, children: [{ type: "text", value: m[2] }] };
+    return [
+      ...children.slice(0, start),
+      { type: "text", value: m[1] },
+      link,
+      { type: "text", value: m[3] },
+      ...children.slice(i + 1),
+    ];
+  };
+  walk(tree, node => {
+    if (node.tagName === "li" && String(node.properties?.id ?? "").includes("fn-")) {
+      node.children.filter(c => c.tagName === "p").forEach(p => (p.children = linkTitle(p.children)));
+    }
+  });
+
   // 1. Collect footnote contents by id, without the "back" link.
   walk(tree, node => {
     if (node.tagName === "li" && String(node.properties?.id ?? "").includes("fn-")) {

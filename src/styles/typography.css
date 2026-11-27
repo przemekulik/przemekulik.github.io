@@ -30,8 +30,8 @@
         @apply font-ui text-muted-foreground;
         display: block;
         position: absolute;
-        left: calc(100% + 2.5rem);
-        width: 13rem;
+        left: calc(100% + 2rem);
+        width: 15rem;
         margin-top: -1.5em;
         font-size: 0.75rem;
         line-height: 1.45;

@@ -23,7 +23,8 @@
 }
 
 @utility max-w-app {
-  @apply max-w-3xl;
+  /* 37rem text column + 2rem gap + 15rem margin notes */
+  @apply max-w-4xl;
 }
 
 @utility app-layout {
@@ -31,7 +32,7 @@
 }
 
 @utility active-nav {
-  @apply underline decoration-wavy decoration-2 underline-offset-8;
+  @apply underline decoration-1 underline-offset-8;
 }
 
 :target {

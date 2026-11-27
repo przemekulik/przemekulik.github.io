@@ -31,10 +31,6 @@
   @apply max-w-app mx-auto w-full px-4;
 }
 
-@utility section-label {
-  @apply font-ui text-muted-foreground text-[0.66rem] font-semibold tracking-[0.09em] uppercase;
-}
-
 @utility active-nav {
   @apply underline decoration-1 underline-offset-8;
 }

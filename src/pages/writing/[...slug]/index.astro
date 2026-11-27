@@ -17,6 +17,7 @@ import AdjacentPostNav from "./_components/AdjacentPostNav.astro";
 import PostToc from "./_components/PostToc.astro";
 import PostEnd from "@/custom/PostEnd.astro";
 import config from "@/config";
+import { readingMinutes } from "@/utils/readingMinutes";
 
 export async function getStaticPaths() {
   const posts = await getCollection("posts");
@@ -80,8 +81,7 @@ const {
   linkedin,
 } = post.data;
 
-// shortcut: ~230 words per minute, plain word count of the Markdown body
-const readingMinutes = Math.max(1, Math.ceil((post.body ?? "").split(/\s+/).length / 230));
+const readMin = readingMinutes(post.body);
 
 const { Content, headings } = await render(post);
 const tocHeadings = config.features.toc && !hideToc ? headings : [];
@@ -140,7 +140,7 @@ const ogImage = ogImageUrl
       </p>
       <div class="font-ui text-muted-foreground mt-5 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm">
         <Datetime {pubDatetime} {modDatetime} {timezone} />
-        <span>{readingMinutes} min read</span>
+        <span>{readMin} min read</span>
         {pdf && (
           <a class="text-accent inline-flex items-center gap-1 hover:underline" href={pdf} download={`${title}.pdf`}>
             <svg aria-hidden="true" class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>

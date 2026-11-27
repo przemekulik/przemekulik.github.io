@@ -1,35 +1,46 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import dayjs from "dayjs";
+import utc from "dayjs/plugin/utc";
+import timezone from "dayjs/plugin/timezone";
 import { getPostUrl } from "@/utils/getPostPaths";
 import { toTransitionName } from "@/utils/toTransitionName";
-import Datetime from "./Datetime.astro";
+import { readingMinutes } from "@/utils/readingMinutes";
+import { resolveTimezone } from "@/utils/resolveTimezone";
+import config from "@/config";
+
+dayjs.extend(utc);
+dayjs.extend(timezone);
 
 type Props = {
   variant?: "h2" | "h3";
 } & CollectionEntry<"posts">;
 
-const { variant: Heading = "h2", id, data, filePath } = Astro.props;
-
-const { title, description, type, track, tags, ...props } = data;
+const { variant: Heading = "h2", id, data, filePath, body } = Astro.props;
+const { title, description, type, track, tags, pubDatetime, modDatetime } = data;
+const shown = modDatetime && modDatetime > pubDatetime ? modDatetime : pubDatetime;
+const date = dayjs(shown)
+  .tz(resolveTimezone(data.timezone ?? config.site.timezone))
+  .format("D MMMM YYYY");
 ---
 
-<li class="my-8" data-track={track} data-tags={tags.join("|")}>
-  <p class="font-ui text-xs">
-    <span class="text-accent font-semibold tracking-widest uppercase">{type}</span>
-    <span class="text-muted-foreground ms-1">{track}</span>
+<li
+  class="border-border border-b py-5"
+  data-track={track}
+  data-tags={tags.join("|")}
+>
+  <p class="font-ui flex flex-wrap items-baseline gap-x-[0.8em]">
+    <span class="text-accent text-[0.66rem] font-semibold tracking-[0.09em] uppercase">{type}</span>
+    <span class="text-muted-foreground text-xs">{date} · {readingMinutes(body)} min read</span>
   </p>
-  <a
-    href={getPostUrl(id, filePath, Astro.currentLocale)}
-    class:list={[
-      "mt-1 inline-block text-xl font-semibold",
-      "decoration-dashed underline-offset-4 hover:underline",
-      "focus-visible:no-underline focus-visible:underline-offset-0",
-    ]}
-  >
-    <Heading transition:name={toTransitionName(id)}>
+  <a href={getPostUrl(id, filePath, Astro.currentLocale)} class="hover:text-accent block">
+    <Heading
+      transition:name={toTransitionName(id)}
+      class="mt-[0.35rem] text-[1.32rem] leading-[1.25] font-semibold"
+    >
       {title}
     </Heading>
   </a>
-  <p class="text-muted-foreground mt-1 max-w-[37rem]">{description}</p>
-  <Datetime {...props} class="font-ui mt-2 text-sm" />
+  <p class="mt-[0.3rem] mb-[0.25rem] max-w-[37rem]">{description}</p>
+  <p class="font-ui text-muted-foreground text-[0.68rem]">{tags.join(" · ")}</p>
 </li>

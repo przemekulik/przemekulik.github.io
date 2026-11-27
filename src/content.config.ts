@@ -22,7 +22,7 @@ const posts = defineCollection({
       type: z.string(),
       track: z.string(),
       pdf: z.string().optional(),
-      linkedin: z.string().url().optional(),
+      linkedin: z.url().optional(),
       canonicalURL: z.string().optional(),
       hideEditPost: z.boolean().optional(),
       hideToc: z.boolean().optional(),

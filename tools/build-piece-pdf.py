@@ -12,7 +12,7 @@ def face(fam, f, w, st="normal"):
 FACES = "".join([face("Inter","inter",w) for w in (400,500,600)] + [face("Source Serif 4","source-serif-4",w) for w in (400,600,700)] + [face("Source Serif 4","source-serif-4",400,"italic")])
 text = pathlib.Path(src).read_text().split("\n---")[0]
 title = re.search(r"^# (.+)$", text, re.M).group(1)
-body = markdown.markdown(re.sub(r"^# .+\n", "", text, count=1, flags=re.M))
+body = markdown.markdown(re.sub(r"^# .+\n", "", text, count=1, flags=re.M), extensions=["smarty"])
 body = re.sub(r"(https://[^\s,)<]+)", r'<a href="\1">\1</a>', body)
 THEME = pathlib.Path(__file__).resolve().parent.parent / "src/styles/theme.css"
 _light = THEME.read_text().split('[data-theme="dark"]')[0]

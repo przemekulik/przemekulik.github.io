@@ -20,7 +20,7 @@ const posts = defineCollection({
       description: z.string(),
       // Research-note header: type label, track, PDF and LinkedIn version
       type: z.string(),
-      track: z.string(),
+      track: z.enum(["Market analysis", "Product management"]),
       pdf: z.string().optional(),
       linkedin: z.url().optional(),
       canonicalURL: z.string().optional(),

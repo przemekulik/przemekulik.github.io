@@ -13,7 +13,7 @@ export default defineAstroPaperConfig({
     dir: "ltr",
   },
   posts: {
-    perPage: 10,
+    perPage: 100, // one page, so the Writing filter sees every piece
     perIndex: 5,
   },
   features: {
@@ -22,7 +22,7 @@ export default defineAstroPaperConfig({
     showArchives: false,
     showBackButton: false,
     editPost: { enabled: false },
-    search: "pagefind",
+    search: false,
     toc: false,
   },
   socials: [

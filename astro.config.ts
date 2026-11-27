@@ -16,6 +16,7 @@ import {
 } from "@shikijs/transformers";
 import { transformerFileName } from "./src/utils/transformers/fileName";
 import { rehypeTableWrapper } from "./src/utils/rehypeTableWrapper";
+import { rehypeSidenotes } from "./src/utils/rehypeSidenotes";
 import {
   inlineTocDeprecation,
   rehypeInlineToc,
@@ -40,8 +41,6 @@ export default defineConfig({
     },
   },
   markdown: {
-    // Keep the author's punctuation exactly as written
-    smartypants: false,
     // Deprecated: the theme no longer uses remark-toc or remark-collapse. They
     // stay in package.json so a customised config importing them still builds,
     // and are removed in v8.
@@ -51,6 +50,7 @@ export default defineConfig({
         rehypeInlineToc,
         rehypeCallouts,
         rehypeTableWrapper,
+        rehypeSidenotes,
       ],
     }),
     shikiConfig: {

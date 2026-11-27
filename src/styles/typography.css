@@ -4,6 +4,43 @@
   /* ===== Override default Tailwind Typography styles ===== */
   .app-prose {
     @apply prose prose-lg leading-relaxed;
+    /* ~70 characters per line at 18px Source Serif */
+    max-width: 37rem;
+    position: relative;
+
+    h2 {
+      font-size: 1.4em; /* ~25px */
+      margin-top: 1.8em;
+    }
+
+    /* Sources: margin notes on wide screens, footnotes at the end on narrow ones */
+    .sidenote {
+      display: none;
+    }
+    sup a[data-footnote-ref] {
+      @apply font-ui text-accent no-underline;
+      font-size: 0.8em;
+    }
+    section[data-footnotes] {
+      @apply border-border mt-10 border-t pt-4 text-base;
+      h2 { @apply sr-only; }
+    }
+    @media (min-width: 64rem) {
+      .sidenote {
+        @apply font-ui text-muted-foreground;
+        display: block;
+        position: absolute;
+        left: calc(100% + 2.5rem);
+        width: 13rem;
+        margin-top: -1.5em;
+        font-size: 0.75rem;
+        line-height: 1.45;
+        overflow-wrap: anywhere;
+        sup { @apply text-accent; }
+        a { @apply text-muted-foreground; }
+      }
+      section[data-footnotes] { display: none; }
+    }
 
     h1,
     h2,

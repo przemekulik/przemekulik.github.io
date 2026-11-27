@@ -3,7 +3,6 @@ import type { GetStaticPaths } from "astro";
 import { getCollection } from "astro:content";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
-import Breadcrumb from "@/components/Breadcrumb.astro";
 import Main from "@/components/Main.astro";
 import Card from "@/components/Card.astro";
 import Footer from "@/components/Footer.astro";
@@ -11,6 +10,7 @@ import Pagination from "@/components/Pagination.astro";
 import { getSortedPosts } from "@/utils/getSortedPosts";
 import { useTranslations } from "@/i18n";
 import config from "@/config";
+import { getUniqueTags } from "@/utils/getUniqueTags";
 
 export const getStaticPaths = (async ({ paginate }) => {
   const posts = await getCollection("posts", ({ data }) => !data.draft);
@@ -18,6 +18,8 @@ export const getStaticPaths = (async ({ paginate }) => {
 }) satisfies GetStaticPaths;
 
 const { page } = Astro.props;
+const tracks = ["Market analysis", "Product management"];
+const tags = getUniqueTags(page.data);
 
 const locale = Astro.currentLocale ?? config.site.lang;
 const t = useTranslations(locale);
@@ -26,15 +28,50 @@ const t = useTranslations(locale);
 <Layout title={`${t.pages.postsTitle} | ${config.site.title}`}>
   <Header />
 
-  <Breadcrumb />
 
   <Main pageTitle={t.pages.postsTitle} pageDesc={t.pages.postsDesc}>
-    <ul>
+    <div id="filters" class="font-ui flex flex-wrap gap-x-4 gap-y-2 text-sm">
+      <button data-filter="" aria-pressed="true">All</button>
+      {tracks.map(tr => <button data-filter={`track:${tr}`} aria-pressed="false">{tr}</button>)}
+      <span class="text-muted-foreground" aria-hidden="true">|</span>
+      {tags.map(({ tagName }) => <button data-filter={`tag:${tagName}`} aria-pressed="false">{tagName}</button>)}
+    </div>
+    <ul id="pieces">
       {page.data.map(data => <Card {...data} />)}
     </ul>
+    <p id="no-pieces" class="text-muted-foreground hidden">Nothing here yet.</p>
   </Main>
 
   <Pagination {page} />
 
   <Footer noMarginTop={page.lastPage > 1} />
 </Layout>
+
+<style>
+  #filters button { color: var(--muted-foreground); }
+  #filters button:hover, #filters button[aria-pressed="true"] { color: var(--accent); }
+  #filters button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 4px; }
+</style>
+
+<script>
+  function setupFilter() {
+    const buttons = document.querySelectorAll<HTMLButtonElement>("#filters button");
+    const items = document.querySelectorAll<HTMLElement>("#pieces > li");
+    buttons.forEach(btn =>
+      btn.addEventListener("click", () => {
+        const [kind, value] = (btn.dataset.filter ?? "").split(/:(.*)/);
+        let shown = 0;
+        items.forEach(li => {
+          const match = !kind
+            || (kind === "track" && li.dataset.track === value)
+            || (kind === "tag" && (li.dataset.tags ?? "").split("|").includes(value));
+          li.hidden = !match;
+          if (match) shown++;
+        });
+        buttons.forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+        document.getElementById("no-pieces")?.classList.toggle("hidden", shown > 0);
+      })
+    );
+  }
+  document.addEventListener("astro:page-load", setupFilter);
+</script>

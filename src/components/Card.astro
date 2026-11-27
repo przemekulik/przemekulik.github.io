@@ -10,10 +10,10 @@ type Props = {
 
 const { variant: Heading = "h2", id, data, filePath } = Astro.props;
 
-const { title, description, type, track, ...props } = data;
+const { title, description, type, track, tags, ...props } = data;
 ---
 
-<li class="my-8">
+<li class="my-8" data-track={track} data-tags={tags.join("|")}>
   <p class="font-ui text-accent text-xs font-semibold tracking-widest uppercase">
     {type} · {track}
   </p>

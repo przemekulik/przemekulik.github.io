@@ -2,7 +2,7 @@
 title: "How API gateways are turning into AI gateways"
 description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
 type: "Point of view"
-track: "Analyst"
+track: "Market analysis"
 pubDatetime: 2026-11-27T12:00:00+01:00
 tags: ["API management", "AI gateways", "MCP"]
 pdf: "/pdf/api-gateways-to-ai-gateways.pdf"
@@ -53,4 +53,6 @@ Just like API gateways were the first to emerge in early API Management market, 
 
 ## API gateway vendors and AI users want the same
 
-Organizations using AI want to be able to govern their use of it. API gateway vendors want to remain relevant in the market by showing that covering AI gateway needs is something natural for them. They want the same thing and this thing is one gateway technology covering API and AI use cases. This will further expand to API Management. Forrester's David Mooter has already written in one of his articles (David Mooter, "Why MuleSoft, Not Agentforce, Is Salesforce's Most Strategic AI Asset", Forrester blog, 14 Oct 2026, https://www.forrester.com/blogs/why-mulesoft-not-agentforce-is-salesforces-most-strategic-ai-asset/), that he's inclined to rename the market to "API and AI Management".
+Organizations using AI want to be able to govern their use of it. API gateway vendors want to remain relevant in the market by showing that covering AI gateway needs is something natural for them. They want the same thing and this thing is one gateway technology covering API and AI use cases. This will further expand to API Management. Forrester's David Mooter has already written in one of his articles[^1], that he's inclined to rename the market to "API and AI Management".
+
+[^1]: David Mooter, "Why MuleSoft, Not Agentforce, Is Salesforce's Most Strategic AI Asset", Forrester blog, 14 Oct 2026, https://www.forrester.com/blogs/why-mulesoft-not-agentforce-is-salesforces-most-strategic-ai-asset/

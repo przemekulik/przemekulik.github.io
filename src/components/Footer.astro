@@ -1,6 +1,15 @@
 ---
 import type { HTMLAttributes } from "astro/types";
 import { useTranslations } from "@/i18n";
+import IconLinkedin from "@/assets/icons/socials/linkedin.svg";
+import IconGithub from "@/assets/icons/socials/github.svg";
+import IconRss from "@/assets/icons/IconRss.svg";
+
+const links = [
+  { href: "https://www.linkedin.com/in/przemekulik/", label: "LinkedIn", Icon: IconLinkedin },
+  { href: "https://github.com/przemekulik", label: "GitHub", Icon: IconGithub },
+  { href: "/rss.xml", label: "RSS feed", Icon: IconRss },
+];
 
 type Props = {
   noMarginTop?: boolean;
@@ -20,9 +29,11 @@ const currentYear = new Date().getFullYear();
     class="border-border flex flex-col items-center justify-between border-t py-6 sm:flex-row-reverse sm:py-4"
   >
     <nav class="flex gap-4" aria-label="Elsewhere">
-      <a class="hover:text-accent" href="https://www.linkedin.com/in/przemekulik/">LinkedIn</a>
-      <a class="hover:text-accent" href="https://github.com/przemekulik">GitHub</a>
-      <a class="hover:text-accent" href="/rss.xml">RSS</a>
+      {links.map(({ href, label, Icon }) => (
+        <a class="text-muted-foreground hover:text-accent" href={href} aria-label={label} title={label}>
+          <Icon class="size-5 fill-transparent stroke-current stroke-2" aria-hidden="true" />
+        </a>
+      ))}
     </nav>
     <div class="my-2 flex flex-col items-center whitespace-nowrap sm:flex-row">
       <span>&#169; {currentYear} {t.footer.copyright}</span>

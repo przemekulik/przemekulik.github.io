@@ -266,6 +266,18 @@ const items = withToc ? buildTocTree(headings) : [];
     }
   }
 
+  /* Phones: smaller and tucked into the corner so it covers less text */
+  @media (max-width: 40rem) {
+    .post-fab {
+      inset-block-end: 0.75rem;
+      inset-inline-end: 0.5rem;
+    }
+    .post-fab-btn {
+      width: 2.75rem;
+      height: 2.75rem;
+    }
+  }
+
   @media print {
     .post-fab,
     .toc-popover {

@@ -14,8 +14,9 @@ const { title, description, type, track, tags, ...props } = data;
 ---
 
 <li class="my-8" data-track={track} data-tags={tags.join("|")}>
-  <p class="font-ui text-accent text-xs font-semibold tracking-widest uppercase">
-    {type} · {track}
+  <p class="font-ui text-xs">
+    <span class="text-accent font-semibold tracking-widest uppercase">{type}</span>
+    <span class="text-muted-foreground ms-1">{track}</span>
   </p>
   <a
     href={getPostUrl(id, filePath, Astro.currentLocale)}

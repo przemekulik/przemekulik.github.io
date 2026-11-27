@@ -17,7 +17,7 @@
 [data-theme="light"] {
   --ink: #1f4a7a;
   --walnut: #6a4223;
-  --accent: var(--ink);
+  --accent: var(--walnut); /* switch back: var(--ink) */
   --background: #f8f5ee;
   --foreground: #1c1b19;
   --muted-foreground: #5f5b54;
@@ -29,7 +29,7 @@
 [data-theme="dark"] {
   --ink: #93b6e3;
   --walnut: #d6ad87;
-  --accent: var(--ink);
+  --accent: var(--walnut); /* switch back: var(--ink) */
   --background: #141413;
   --foreground: #e9e6e0;
   --muted-foreground: #a6a198;

@@ -38,12 +38,33 @@
   letter-spacing: 0.1em;
 }
 
+@utility lead {
+  /* page openers: home intro, About opening */
+  @apply text-lg leading-relaxed md:text-[22px] md:leading-normal;
+}
+
+@utility heading-section {
+  /* section headings outside prose, same size as prose h2 */
+  font-size: 1.575rem;
+  @apply font-semibold;
+}
+
+@utility selected {
+  /* current page in the menu, active filter */
+  @apply underline decoration-1 underline-offset-[6px];
+}
+
+@utility link {
+  /* every text link outside prose: same as links inside prose */
+  @apply text-accent underline decoration-1 underline-offset-3 hover:decoration-2;
+}
+
 @utility app-layout {
   @apply max-w-app mx-auto w-full px-4;
 }
 
 @utility active-nav {
-  @apply underline decoration-1 underline-offset-8;
+  @apply selected;
 }
 
 :target {

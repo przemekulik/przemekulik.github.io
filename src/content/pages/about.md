@@ -20,7 +20,7 @@ I've spent about 20 years in integration and API management, from solution archi
 - **IT analyst and project roles in life insurance**, Commercial Union (later Aviva) and Pramerica (Prudential), 2000–2007.
 
 ### Headline results
-- Built a new full-lifecycle API Management platform — API Gateway, Microgateway, Developer Portal, API Control Plane and API Studio — and retired the legacy stack it replaced
+- Built a new full-lifecycle API Management platform – API Gateway, Microgateway, Developer Portal, API Control Plane and API Studio – and retired the legacy stack it replaced
 - Took webMethods from outside Gartner's Leaders quadrant to Leader in the Magic Quadrant for API Management, six years running (2018–2023)
 - Moved from Strong Performer to Leader in every Forrester Wave for API Management, 2018–2024, with the top Current Offering score of all 15 vendors in 2020
 - Grew revenue 20–30%+ a year from 2017
@@ -28,29 +28,29 @@ I've spent about 20 years in integration and API management, from solution archi
 ## Speaking
 
 ### Conferences
-- apidays LIVE Helsinki 2021 — [There is more to API than meets the eye](https://www.youtube.com/watch?v=cGYq1li7RXE)
-- apidays LIVE Paris 2020 — [Avoid Building a Microservices Death Star](https://www.youtube.com/watch?v=q1-VqBiyqzQ)
-- apidays LIVE New York 2020 — [Microservices Architectures: Agility vs Complexity](https://www.youtube.com/watch?v=8vKdcSBqBck)
-- apidays Virtual Helsinki 2020 — [Take control of microservices with App Mesh](https://www.youtube.com/watch?v=w_rlnW7XB2Q)
-- apidays Paris 2019 — [Microservice Architectures: Agility vs. Complexity](https://www.youtube.com/watch?v=03QYwYjWLxA)
+- apidays LIVE Helsinki 2021 – [There is more to API than meets the eye](https://www.youtube.com/watch?v=cGYq1li7RXE)
+- apidays LIVE Paris 2020 – [Avoid Building a Microservices Death Star](https://www.youtube.com/watch?v=q1-VqBiyqzQ)
+- apidays LIVE New York 2020 – [Microservices Architectures: Agility vs Complexity](https://www.youtube.com/watch?v=8vKdcSBqBck)
+- apidays Virtual Helsinki 2020 – [Take control of microservices with App Mesh](https://www.youtube.com/watch?v=w_rlnW7XB2Q)
+- apidays Paris 2019 – [Microservice Architectures: Agility vs. Complexity](https://www.youtube.com/watch?v=03QYwYjWLxA)
 - apidays Melbourne and Singapore (no public recording)
 - Software AG International User Group, yearly 2018–2024, including API-led Event Driven Architecture (IUG 2021, Developer Track) (no public recording)
 - IBM customer events, including IBM Hursley Summit (no public recording)
 
 ### Webinars with analysts
-- With David Mooter, Forrester — [Conquering API Sprawl](https://www.brighttalk.com/webcast/17917/585394) (2023)
-- With David Mooter, Forrester — API product management: why API products fail and how to prevent it (2022, no public recording)
-- With Randy Heffner, Forrester — [How to Avoid Building a Microservices Death Star](https://www.brighttalk.com/webcast/17917/428437)
+- With David Mooter, Forrester – [Conquering API Sprawl](https://www.brighttalk.com/webcast/17917/585394) (2023)
+- With David Mooter, Forrester – API product management: why API products fail and how to prevent it (2022, no public recording)
+- With Randy Heffner, Forrester – [How to Avoid Building a Microservices Death Star](https://www.brighttalk.com/webcast/17917/428437)
 
 ### Other webinars and virtual summits
 - [Tackling API Sprawl: Managing Complexity in Your API Landscape](https://www.brighttalk.com/webcast/17917/599219)
 - [How to Create an App Mesh for API Awareness in a Microservices Architecture](https://www.brighttalk.com/webcast/17917/388063) (2020)
-- Integration Developer News, Cloud Architecture Summit 2020 — [App Mesh: API Awareness in Microservices Architectures](https://www.idevnews.com/registration?event_id=501&code=a7246) (registration required)
-- Integration Developer News virtual summit — [Tackling API Sprawl: How to Address the Growing Complexity of Your API Landscape](https://www.idevnews.com/tags/) (registration required)
+- Integration Developer News, Cloud Architecture Summit 2020 – [App Mesh: API Awareness in Microservices Architectures](https://www.idevnews.com/registration?event_id=501&code=a7246) (registration required)
+- Integration Developer News virtual summit – [Tackling API Sprawl: How to Address the Growing Complexity of Your API Landscape](https://www.idevnews.com/tags/) (registration required)
 - webMethods.io Integration: API & B2B Vision & Roadmap, with Subhash Ramachandran and Sachin Gadre (no public recording)
 
 ### Interviews
-- [How event-driven architecture is changing APIs](https://techcommunity.medium.com/how-event-driven-architecture-eda-is-changing-apis-879f028249e1) — Software AG Tech Community
+- [How event-driven architecture is changing APIs](https://techcommunity.medium.com/how-event-driven-architecture-eda-is-changing-apis-879f028249e1) – Software AG Tech Community
 
 ## Education
 

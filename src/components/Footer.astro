@@ -5,11 +5,14 @@ import IconLinkedin from "@/assets/icons/socials/linkedin.svg";
 import IconGithub from "@/assets/icons/socials/github.svg";
 import IconRss from "@/assets/icons/IconRss.svg";
 
-const links = [
-  { href: "https://www.linkedin.com/in/przemekulik/", label: "LinkedIn", Icon: IconLinkedin },
-  { href: "https://github.com/przemekulik", label: "GitHub", Icon: IconGithub },
-  { href: "/rss.xml", label: "RSS feed", Icon: IconRss },
-];
+import { contactLinks } from "@/data/contact";
+
+const icons = { linkedin: IconLinkedin, github: IconGithub, rss: IconRss };
+const links = contactLinks.map(({ href, label, icon }) => ({
+  href,
+  label: icon === "rss" ? "RSS feed" : label,
+  Icon: icons[icon],
+}));
 
 type Props = {
   noMarginTop?: boolean;

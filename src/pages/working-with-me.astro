@@ -26,8 +26,10 @@ const { Content } = await render(page);
   <Header />
 
 
-  <Main pageTitle={page.data.title} class="app-prose">
+  <Main pageTitle={page.data.title} >
+    <div class="app-prose mt-6">
     <Content />
+    </div>
   </Main>
 
   <Footer />

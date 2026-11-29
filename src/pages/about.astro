@@ -28,7 +28,8 @@ const { Content } = await render(about);
   <Header />
 
 
-  <Main pageTitle={about.data.title} class="app-prose">
+  <Main pageTitle={about.data.title} >
+    <div class="app-prose mt-6">
     <Image
       src={photo}
       alt="Przemek Kulik"
@@ -47,6 +48,7 @@ const { Content } = await render(about);
       <a class="text-accent hover:underline" href="/rss.xml">RSS</a>
     </p>
     <p class="font-ui not-prose text-muted-foreground mt-4 text-sm">Everything here is written by me. No AI-generated text.</p>
+    </div>
   </Main>
 
   <Footer />

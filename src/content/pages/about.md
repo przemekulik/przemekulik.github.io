@@ -17,7 +17,7 @@ I've spent about 20 years in integration and API management, from solution archi
 - **Director, Product Management**, Solace, Aug 2025–Nov 2026 – Event-driven integration. I defined a new product for event-driven data pipelines, serving both citizen developers and expert integrators, and built the company's first customer ideas portal and NPS program.
 - **Program Director, Product Management**, IBM, Jul 2024–Jul 2025 – I co-led the convergence of webMethods API Management and IBM API Connect after the acquisition, with no customer losses during my tenure, and extended the early release of API Studio to support AI agents with automatic MCP tool generation.
 - **From Solution Architecture to VP, Product Management**, Software AG, Apr 2007–Jun 2024 (17 years) – I led the product direction for up to 9 R&D teams across Germany, India and the UK. I started as an individual-contributor PM and went on to hire and grow a team of product managers across webMethods API Management, Master Data Management, B2B (2021–2022) and process mining (2014–2015).
-- **IT analyst and project roles in life insurance**, Commercial Union (later Aviva) and Pramerica (Prudential), 2000–2007
+- **IT analyst and project roles in life insurance**, Commercial Union (later Aviva) and Pramerica (Prudential), 2000–2007.
 
 ### Headline results
 - Built a new full-lifecycle API Management platform — API Gateway, Microgateway, Developer Portal, API Control Plane and API Studio — and retired the legacy stack it replaced
@@ -47,7 +47,7 @@ I've spent about 20 years in integration and API management, from solution archi
 - [How to Create an App Mesh for API Awareness in a Microservices Architecture](https://www.brighttalk.com/webcast/17917/388063) (2020)
 - Integration Developer News, Cloud Architecture Summit 2020 — [App Mesh: API Awareness in Microservices Architectures](https://www.idevnews.com/registration?event_id=501&code=a7246) (registration required)
 - Integration Developer News virtual summit — [Tackling API Sprawl: How to Address the Growing Complexity of Your API Landscape](https://www.idevnews.com/tags/) (registration required)
-- webMethods.io Integration: API & B2B Vision & Roadmap, with Subhash Ramachandran and Sachin Gadre (no public recording found)
+- webMethods.io Integration: API & B2B Vision & Roadmap, with Subhash Ramachandran and Sachin Gadre (no public recording)
 
 ### Interviews
 - [How event-driven architecture is changing APIs](https://techcommunity.medium.com/how-event-driven-architecture-eda-is-changing-apis-879f028249e1) — Software AG Tech Community
@@ -63,5 +63,3 @@ Born and raised behind the Iron Curtain. Husband of one, father of two. Brazilia
 ## Short bio
 
 Przemek Kulik is a product management leader in integration, API management and AI infrastructure, based in Poland. He spent most of his career at Software AG, rising from solution architect to VP of Product Management, and built the webMethods API Management platform that became a Gartner and Forrester Leader. He writes about API management, integration and iPaaS, AI infrastructure and product management practice. He is a purple belt in Brazilian jiu-jitsu, an avid reader and a foodie.
-
-<!-- CONTACT LINKS (email, LinkedIn, GitHub, X, RSS) and the DISCLOSURE LINE are added by the page layout below this text. Nothing to write here. -->

@@ -45,7 +45,6 @@ export interface UIStrings {
     tagsDesc: string;
 
     postsTitle: string;
-    postsDesc: string;
 
     archivesTitle: string;
     archivesDesc: string;

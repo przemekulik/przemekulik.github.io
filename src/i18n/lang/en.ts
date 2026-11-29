@@ -46,7 +46,6 @@ export default {
     tagsDesc: "Topics across the pieces.",
 
     postsTitle: "Writing",
-    postsDesc: "All pieces, newest first.",
 
     archivesTitle: "Archives",
     archivesDesc: "All the articles I've archived.",

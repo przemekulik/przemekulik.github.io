@@ -18,7 +18,7 @@ const locale = Astro.currentLocale ?? config.site.lang;
     <div class="mb-14 text-center">
       <h1 class="text-3xl font-semibold">Page not found</h1>
       <p class="font-ui text-muted-foreground mt-3">
-        <a class="text-accent hover:underline" href={getRelativeLocaleUrl(locale, "writing")}>Go to Writing</a>
+        <a class="link" href={getRelativeLocaleUrl(locale, "writing")}>Go to Writing</a>
       </p>
     </div>
   </main>

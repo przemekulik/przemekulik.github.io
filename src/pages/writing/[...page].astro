@@ -34,14 +34,14 @@ const t = useTranslations(locale);
       <div class="flex items-baseline gap-x-4">
         <span class="filter-label label">Track</span>
         <div class="flex flex-wrap gap-x-4 gap-y-1">
-          <button data-filter="" aria-pressed="true">All</button>
-          {tracks.map(tr => <button data-filter={`track:${tr}`} aria-pressed="false">{tr}</button>)}
+          <button class="aria-pressed:selected" data-filter="" aria-pressed="true">All</button>
+          {tracks.map(tr => <button class="aria-pressed:selected" data-filter={`track:${tr}`} aria-pressed="false">{tr}</button>)}
         </div>
       </div>
       <div class="flex items-baseline gap-x-4">
         <span class="filter-label label">Topic</span>
         <div class="flex flex-wrap gap-x-4 gap-y-1">
-          {tags.map(({ tagName }) => <button data-filter={`tag:${tagName}`} aria-pressed="false">{tagName}</button>)}
+          {tags.map(({ tagName }) => <button class="aria-pressed:selected" data-filter={`tag:${tagName}`} aria-pressed="false">{tagName}</button>)}
         </div>
       </div>
     </div>
@@ -64,7 +64,6 @@ const t = useTranslations(locale);
     color: var(--foreground);
   }
   #filters button:hover, #filters button[aria-pressed="true"] { color: var(--accent); }
-  #filters button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 4px; }
 </style>
 
 <script>

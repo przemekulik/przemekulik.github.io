@@ -22,7 +22,7 @@ const { title, description, type, track, tags, ...props } = data;
     href={getPostUrl(id, filePath, Astro.currentLocale)}
     class:list={[
       "mt-1 inline-block text-xl font-semibold",
-      "decoration-dashed underline-offset-4 hover:underline",
+      "decoration-1 underline-offset-3 hover:underline",
       "focus-visible:no-underline focus-visible:underline-offset-0",
     ]}
   >
@@ -31,5 +31,5 @@ const { title, description, type, track, tags, ...props } = data;
     </Heading>
   </a>
   <p class="text-muted-foreground mt-1 max-w-measure">{description}</p>
-  <Datetime {...props} class="font-ui mt-4 text-[13px]" />
+  <Datetime {...props} class="font-ui mt-4 text-sm" />
 </li>

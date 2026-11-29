@@ -31,9 +31,9 @@ const homePath = getRelativeLocaleUrl(locale, "");
     data-home-path={homePath}
     class="app-layout my-1"
   >
-    <section id="hero" class="border-border border-b pt-10 pb-8 text-lg leading-relaxed">
+    <section id="hero" class="border-border border-b pt-10 pb-8">
       <h1 class="sr-only">Przemek Kulik</h1>
-      <p class="md:text-[22px] md:leading-normal">I've spent most of my career in enterprise software roles – from solution architecture to product management, in the integration and API management space – and I write about my experience as a product manager, my views and analyses of developments in iPaaS and API management and how they're being redefined by AI. Feel free to challenge me; that's how I learn.</p>
+      <p class="lead">I've spent most of my career in enterprise software roles – from solution architecture to product management, in the integration and API management space – and I write about my experience as a product manager, my views and analyses of developments in iPaaS and API management and how they're being redefined by AI. Feel free to challenge me; that's how I learn.</p>
     </section>
 
     {
@@ -45,7 +45,7 @@ const homePath = getRelativeLocaleUrl(locale, "");
             { "border-border border-b": recentPosts.length > 0 },
           ]}
         >
-          <h2 class="text-2xl font-semibold tracking-wide">
+          <h2 class="heading-section">
             {t.home.featured}
           </h2>
           <ul>
@@ -60,7 +60,7 @@ const homePath = getRelativeLocaleUrl(locale, "");
     {
       recentPosts.length > 0 && (
         <section id="recent-posts" class="pt-12 pb-6">
-          <h2 class="text-2xl font-semibold tracking-wide">
+          <h2 class="heading-section">
             {t.home.recentPosts}
           </h2>
           <ul>
@@ -72,12 +72,12 @@ const homePath = getRelativeLocaleUrl(locale, "");
       )
     }
 
-    <div class="my-8 text-center">
-      <LinkButton href={getRelativeLocaleUrl(locale, "writing")}>
+    <p class="font-ui my-8 text-sm">
+      <a class="link inline-flex items-center gap-1" href={getRelativeLocaleUrl(locale, "writing")}>
         {t.home.allPosts}
-        <IconArrowRight class="inline-block rtl:-rotate-180" />
-      </LinkButton>
-    </div>
+        <IconArrowRight class="inline-block size-4 rtl:-rotate-180" />
+      </a>
+    </p>
   </main>
   <Footer />
 </Layout>

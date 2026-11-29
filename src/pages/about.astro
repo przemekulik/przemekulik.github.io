@@ -5,7 +5,6 @@ import Header from "@/components/Header.astro";
 import Main from "@/components/Main.astro";
 import Footer from "@/components/Footer.astro";
 import config from "@/config";
-import { Image } from "astro:assets";
 import photo from "@/assets/przemek-kulik.jpg";
 
 const about = await getEntry("pages", "about");
@@ -28,26 +27,16 @@ const { Content } = await render(about);
   <Header />
 
 
-  <Main pageTitle={about.data.title} >
-    <div class="app-prose mt-6">
-    <Image
-      src={photo}
-      alt="Przemek Kulik"
-      width={320}
-      height={320}
-      class="mx-0 mb-6 size-32 rounded-full border-0 object-cover sm:size-40"
-    />
-    <Content />
-    <p class="font-ui not-prose mt-8 text-sm">
-      <a class="text-accent hover:underline" href="mailto:przemek@przemekulik.com">przemek@przemekulik.com</a>
-      <span class="text-muted-foreground" aria-hidden="true"> · </span>
-      <a class="text-accent hover:underline" href="https://www.linkedin.com/in/przemekulik/">LinkedIn</a>
-      <span class="text-muted-foreground" aria-hidden="true"> · </span>
-      <a class="text-accent hover:underline" href="https://github.com/przemekulik">GitHub</a>
-      <span class="text-muted-foreground" aria-hidden="true"> · </span>
-      <a class="text-accent hover:underline" href="/rss.xml">RSS</a>
-    </p>
-    <p class="font-ui not-prose text-muted-foreground mt-4 text-sm">Everything here is written by me. No AI-generated text.</p>
+  <Main
+    pageTitle={about.data.title}
+    lead={about.data.lead}
+    photo={photo}
+    photoAlt="Przemek Kulik"
+    contact
+  >
+    <div class="app-prose mt-10">
+      <Content />
+      <p class="font-ui not-prose text-muted-foreground mt-10 text-sm">Everything here is written by me. No AI-generated text.</p>
     </div>
   </Main>
 

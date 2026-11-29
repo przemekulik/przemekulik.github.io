@@ -1,9 +1,8 @@
 ---
 title: "About"
 description: "Product management leader writing on API management, integration and iPaaS, AI infrastructure and product practice, from 20 years in enterprise software."
+lead: "I’ve spent about 20 years in integration and API management, from solution architecture to managing products and leading product management teams. I’ve seen the technology circle of life recycle old ideas and refresh them with the latest trend a few times. I’ve helped it spin, too. I write for myself and other product people, solution architects and analysts. That’s how I challenge myself to take a deeper look."
 ---
-
-I've spent about 20 years in integration and API management, from solution architecture to managing products and leading product management teams. I've seen the technology circle of life recycle old ideas and refresh them with the latest trend a few times. I've helped it spin, too. I write for myself and other product people, solution architects and analysts. That's how I challenge myself to take a deeper look.
 
 ## What I write about
 

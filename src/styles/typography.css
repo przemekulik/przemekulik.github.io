@@ -5,7 +5,7 @@
   .app-prose {
     @apply prose prose-lg leading-relaxed;
     /* ~70 characters per line at 18px Source Serif */
-    max-width: 37rem;
+    @apply max-w-measure;
     position: relative;
 
     h2 {

@@ -27,6 +27,17 @@
   @apply max-w-4xl;
 }
 
+@utility max-w-measure {
+  /* the reading column: ~60–70 characters at 18px Source Serif */
+  max-width: 37rem;
+}
+
+@utility label {
+  /* small capitals label: type labels, filter labels, prose subheadings */
+  @apply font-ui text-xs font-semibold uppercase;
+  letter-spacing: 0.1em;
+}
+
 @utility app-layout {
   @apply max-w-app mx-auto w-full px-4;
 }

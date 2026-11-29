@@ -126,7 +126,7 @@ const ogImage = ogImageUrl
   >
     <header class="border-border border-b pb-6">
       <p class="font-ui text-xs">
-        <span class="text-accent font-semibold tracking-widest uppercase">{type}</span>
+        <span class="label text-accent">{type}</span>
         <span class="text-muted-foreground ms-1">{track}</span>
       </p>
       <h1
@@ -135,7 +135,7 @@ const ogImage = ogImageUrl
       >
         {title}
       </h1>
-      <p class="text-muted-foreground mt-4 max-w-[37rem] text-lg leading-relaxed">
+      <p class="text-muted-foreground mt-4 max-w-measure text-lg leading-relaxed">
         {description}
       </p>
       <div class="font-ui text-muted-foreground mt-5 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm">
@@ -167,7 +167,7 @@ const ogImage = ogImageUrl
       </article>
     </div>
 
-    <hr class="border-border my-8 max-w-[37rem]" />
+    <hr class="border-border my-8 max-w-measure" />
 
     <BackToTopButton headings={tocHeadings} />
 

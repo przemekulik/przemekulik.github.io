@@ -15,7 +15,7 @@ const { title, description, type, track, tags, ...props } = data;
 
 <li class="my-8" data-track={track} data-tags={tags.join("|")}>
   <p class="font-ui text-xs">
-    <span class="text-accent font-semibold tracking-widest uppercase">{type}</span>
+    <span class="label text-accent">{type}</span>
     <span class="text-muted-foreground ms-1">{track}</span>
   </p>
   <a
@@ -30,6 +30,6 @@ const { title, description, type, track, tags, ...props } = data;
       {title}
     </Heading>
   </a>
-  <p class="text-muted-foreground mt-1 max-w-[37rem]">{description}</p>
+  <p class="text-muted-foreground mt-1 max-w-measure">{description}</p>
   <Datetime {...props} class="font-ui mt-4 text-[13px]" />
 </li>

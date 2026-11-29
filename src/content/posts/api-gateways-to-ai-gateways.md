@@ -1,10 +1,11 @@
 ---
 title: "How API gateways are turning into AI gateways"
-description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+description: "API gateways are turning into AI gateways, and they should. There are many similarities between how AI services are managed and how APIs are managed."
 type: "Point of view"
 track: "Market analysis"
 pubDatetime: 2026-11-27T12:00:00+01:00
 tags: ["API management", "AI gateways", "MCP"]
+linkedin: ""
 pdf: "/pdf/api-gateways-to-ai-gateways.pdf"
 ---
 

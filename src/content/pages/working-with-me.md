@@ -2,7 +2,7 @@
 title: "Working with me"
 description: "How to work with Przemek Kulik: how to reach me, how I decide and disagree, how I give and take feedback, and what I value."
 lead: >-
-    This page is the "user manual" for Przemek (that's me) for those who want to or need to interact with me. I maintain it myself and try to be direct. If anything seems pretentious or overbearing, let me know so I can change it. It's not meant as a replacement for actually getting to know each other.
+    This page is the “user manual” for Przemek (that's me) for those who want to or need to interact with me. I maintain it myself and try to be direct. If anything seems pretentious or overbearing, let me know so I can change it. It's not meant as a replacement for actually getting to know each other.
 ---
 
 ## How to reach me

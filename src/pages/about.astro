@@ -5,6 +5,8 @@ import Header from "@/components/Header.astro";
 import Main from "@/components/Main.astro";
 import Footer from "@/components/Footer.astro";
 import config from "@/config";
+import { Image } from "astro:assets";
+import photo from "@/assets/przemek-kulik.jpg";
 
 const about = await getEntry("pages", "about");
 
@@ -27,6 +29,13 @@ const { Content } = await render(about);
 
 
   <Main pageTitle={about.data.title} class="app-prose">
+    <Image
+      src={photo}
+      alt="Przemek Kulik"
+      width={320}
+      height={320}
+      class="mx-0 mb-6 size-32 rounded-full border-0 object-cover sm:size-40"
+    />
     <Content />
     <p class="font-ui not-prose mt-8 text-sm">
       <a class="text-accent hover:underline" href="mailto:przemek@przemekulik.com">przemek@przemekulik.com</a>

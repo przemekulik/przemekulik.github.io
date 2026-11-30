@@ -4,7 +4,7 @@ export default defineAstroPaperConfig({
   site: {
     url: "https://przemekulik.com/",
     title: "Przemek Kulik",
-    description: "Writing on API management, integration, event-driven architecture and AI infrastructure.",
+    description: "Writing about my experience as a product manager, my views and analyses of developments in iPaaS and API management and how they’re being redefined by AI",
     author: "Przemek Kulik",
     profile: "https://przemekulik.com/about",
     ogImage: "default-og.jpg",
@@ -28,6 +28,7 @@ export default defineAstroPaperConfig({
   socials: [
     { name: "linkedin", url: "https://www.linkedin.com/in/przemekulik/" },
     { name: "github", url: "https://github.com/przemekulik" },
+    { name: "x", url: "https://x.com/przemekulik" },
   ],
   shareLinks: [],
 });

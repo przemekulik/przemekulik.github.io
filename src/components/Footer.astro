@@ -3,11 +3,12 @@ import type { HTMLAttributes } from "astro/types";
 import { useTranslations } from "@/i18n";
 import IconLinkedin from "@/assets/icons/socials/linkedin.svg";
 import IconGithub from "@/assets/icons/socials/github.svg";
+import IconX from "@/assets/icons/socials/x.svg";
 import IconRss from "@/assets/icons/IconRss.svg";
 
 import { contactLinks } from "@/data/contact";
 
-const icons = { linkedin: IconLinkedin, github: IconGithub, rss: IconRss };
+const icons = { linkedin: IconLinkedin, github: IconGithub, x: IconX, rss: IconRss };
 const links = contactLinks.map(({ href, label, icon }) => ({
   href,
   label: icon === "rss" ? "RSS feed" : label,

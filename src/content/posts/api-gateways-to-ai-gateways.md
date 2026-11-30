@@ -5,7 +5,7 @@ type: "Point of view"
 track: "Market analysis"
 pubDatetime: 2026-11-27T12:00:00+01:00
 tags: ["API management", "AI gateways", "MCP"]
-linkedin: "https://www.linkedin.com/in/przemekulik/"
+linkedin: "https://www.linkedin.com/pulse/how-api-gateways-turning-ai-przemek-kulik-ukmgf"
 pdf: "/pdf/api-gateways-to-ai-gateways.pdf"
 ---
 

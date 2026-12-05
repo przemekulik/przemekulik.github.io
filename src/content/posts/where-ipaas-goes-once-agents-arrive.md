@@ -5,6 +5,7 @@ type: "Analyst note"
 track: "Market analysis"
 pubDatetime: 2026-12-04T12:00:00+01:00
 tags: ["iPaaS", "BOAT", "Integration"]
+linkedin: "https://www.linkedin.com/pulse/where-ipaas-goes-once-agents-arrive-przemek-kulik-g5lxf/"
 pdf: "/pdf/where-ipaas-goes-once-agents-arrive.pdf"
 ---
 

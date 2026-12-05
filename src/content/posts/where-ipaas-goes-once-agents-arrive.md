@@ -4,7 +4,7 @@ description: "iPaaS may have reached the stage in its lifecycle, when it will be
 type: "Analyst note"
 track: "Market analysis"
 pubDatetime: 2026-12-04T12:00:00+01:00
-tags: ["API management", "AI gateways", "MCP", "iPaaS"]
+tags: ["iPaaS", "BOAT", "Integration"]
 pdf: "/pdf/where-ipaas-goes-once-agents-arrive.pdf"
 ---
 

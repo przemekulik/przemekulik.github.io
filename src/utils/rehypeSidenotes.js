@@ -69,7 +69,7 @@ export const rehypeSidenotes = () => tree => {
       // References right next to each other share one sidenote, so their notes don't overlap
       const last = out[out.length - 1];
       if (last?.properties?.className?.includes("sidenote")) {
-        out.splice(out.length - 1, 0, child);
+        out.splice(out.length - 1, 0, { type: "element", tagName: "sup", properties: {}, children: [{ type: "text", value: "," }] }, child);
         last.children.push({ type: "element", tagName: "br", properties: {}, children: [] }, ...entry);
         continue;
       }

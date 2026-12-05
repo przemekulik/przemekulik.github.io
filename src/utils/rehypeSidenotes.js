@@ -55,24 +55,26 @@ export const rehypeSidenotes = () => tree => {
   // 2. After each reference, insert the note as a sidenote.
   walk(tree, node => {
     if (!node.children) return;
-    node.children = node.children.flatMap(child => {
+    const out = [];
+    for (const child of node.children) {
       const a = child.tagName === "sup" && child.children?.find(c => c.tagName === "a");
       const body = a && notes.get(a.properties?.href);
-      if (!body) return [child];
+      if (!body) { out.push(child); continue; }
       const num = a.children.map(t => t.value).join("");
-      return [
-        child,
-        {
-          type: "element",
-          tagName: "span",
-          properties: { className: ["sidenote"] },
-          children: [
-            { type: "element", tagName: "sup", properties: {}, children: [{ type: "text", value: num }] },
-            { type: "text", value: " " },
-            ...body,
-          ],
-        },
+      const entry = [
+        { type: "element", tagName: "sup", properties: {}, children: [{ type: "text", value: num }] },
+        { type: "text", value: " " },
+        ...body,
       ];
-    });
+      // References right next to each other share one sidenote, so their notes don't overlap
+      const last = out[out.length - 1];
+      if (last?.properties?.className?.includes("sidenote")) {
+        out.splice(out.length - 1, 0, child);
+        last.children.push({ type: "element", tagName: "br", properties: {}, children: [] }, ...entry);
+        continue;
+      }
+      out.push(child, { type: "element", tagName: "span", properties: { className: ["sidenote"] }, children: entry });
+    }
+    node.children = out;
   });
 };

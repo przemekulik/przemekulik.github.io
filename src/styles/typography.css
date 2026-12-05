@@ -24,6 +24,7 @@
     section[data-footnotes] {
       @apply border-border mt-10 border-t pt-4 text-base;
       h2 { @apply sr-only; }
+      a[data-footnote-backref] { @apply text-muted-foreground no-underline; }
     }
     @media (min-width: 64rem) {
       .sidenote {

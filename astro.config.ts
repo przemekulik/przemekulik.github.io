@@ -45,6 +45,12 @@ export default defineConfig({
     // stay in package.json so a customised config importing them still builds,
     // and are removed in v8.
     processor: unified({
+      remarkRehype: {
+        footnoteBackContent: (_: number, n: number) => [
+          { type: "text" as const, value: "↩︎" },
+          ...(n > 1 ? [{ type: "element" as const, tagName: "sup", properties: {}, children: [{ type: "text" as const, value: String(n) }] }] : []),
+        ],
+      },
       rehypePlugins: [
         rehypeHeadingIds,
         rehypeInlineToc,
